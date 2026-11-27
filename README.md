@@ -82,7 +82,7 @@ Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem 
 
 ## 27.11.2026
 
-- [ ] HA: Im Repo „Spiel“ ein README erstellen, das erklärt, worum es im Monsterspiel geht und wie man es spielt (Aktionen, Monster, Upgrades). Im Lernjournal von „Lernperiode-2“ einen Link zum Repo „Spiel“ einfügen.
+- [x] HA: Im Repo „Spiel“ ein README erstellen, das erklärt, worum es im Monsterspiel geht und wie man es spielt (Aktionen, Monster, Upgrades). Im Lernjournal von „Lernperiode-2“ einen Link zum Repo „Spiel“ einfügen.
 
 - [ ] Einen Endboss einbauen: Nach 5 besiegten Monstern erscheint statt eines normalen Monsters der Endboss mit vielen Lebenspunkten und viel Schaden. Wenn man ihn besiegt, erscheint eine spezielle Siegesmeldung.
 
