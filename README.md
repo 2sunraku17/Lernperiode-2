@@ -92,4 +92,10 @@ Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem 
 
 ## 04.12.2026
 
-- [ ] Einen Rekord einbauen: Das Programm merkt sich die höchste Anzahl besiegter Monster, solange es läuft. Wenn man den Rekord bricht, erscheint am Spielende „Neuer Rekord!“.
+## 04.12.2026
+
+- [ ] HA: Godot (.NET-Version) installieren und ein 2D-Projekt erstellen. Einen Boden und ein paar Plattformen bauen und eine Spielerfigur programmieren, die mit den Pfeiltasten läuft, mit der Leertaste springt und durch die Schwerkraft wieder runterfällt.
+
+- [ ] HA: Ein Monster einbauen, das auf dem Boden hin und her läuft. Wenn der Spieler das Monster berührt, verliert er Lebenspunkte. Die Lebenspunkte werden oben im Bild mit einem Label angezeigt.
+
+- [ ] Einen Angriff einbauen: Mit der Taste F greift der Spieler an, wenn er nahe beim Monster ist. Das Monster hat eigene Lebenspunkte, verschwindet bei 0 und erscheint danach an einer zufälligen Stelle neu.
