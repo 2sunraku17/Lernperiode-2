@@ -84,10 +84,12 @@ Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem 
 
 - [x] HA: Im Repo „Spiel“ ein README erstellen, das erklärt, worum es im Monsterspiel geht und wie man es spielt (Aktionen, Monster, Upgrades). Im Lernjournal von „Lernperiode-2“ einen Link zum Repo „Spiel“ einfügen.
 
-- [ ] Einen Endboss einbauen: Nach 5 besiegten Monstern erscheint statt eines normalen Monsters der Endboss mit vielen Lebenspunkten und viel Schaden. Wenn man ihn besiegt, erscheint eine spezielle Siegesmeldung.
+- [x] Einen Endboss einbauen: Nach 5 besiegten Monstern erscheint statt eines normalen Monsters der Endboss mit vielen Lebenspunkten und viel Schaden. Wenn man ihn besiegt, erscheint eine spezielle Siegesmeldung.
 
-- [ ] Monster-Spezialangriffe einbauen: Der Drache hat eine Chance von 20 %, Feuer zu speien und doppelten Schaden zu machen. Dann erscheint in Rot die Meldung „Der Drache speit Feuer!“.
+- [x] Monster-Spezialangriffe einbauen: Der Drache hat eine Chance von 20 %, Feuer zu speien und doppelten Schaden zu machen. Dann erscheint in Rot die Meldung „Der Drache speit Feuer!“.
 
-- [ ] Ein Gold-System einbauen: Jedes besiegte Monster gibt Gold (z. B. Goblin 5, Drache 30). Nach jedem Kampf kann man für 20 Gold einen Heiltrank kaufen. Bei zu wenig Gold oder ungültiger Eingabe erscheint eine Fehlermeldung.
+- [x] Ein Gold-System einbauen: Jedes besiegte Monster gibt Gold (z. B. Goblin 5, Drache 30). Nach jedem Kampf kann man für 20 Gold einen Heiltrank kaufen. Bei zu wenig Gold oder ungültiger Eingabe erscheint eine Fehlermeldung.
+
+## 04.12.2026
 
 - [ ] Einen Rekord einbauen: Das Programm merkt sich die höchste Anzahl besiegter Monster, solange es läuft. Wenn man den Rekord bricht, erscheint am Spielende „Neuer Rekord!“.
