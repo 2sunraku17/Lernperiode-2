@@ -98,4 +98,6 @@ Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem 
 
 - [x] HA: Ein Monster einbauen, das auf dem Boden hin und her läuft. Wenn der Spieler das Monster berührt, verliert er Lebenspunkte. Die Lebenspunkte werden oben im Bild mit einem Label angezeigt.
 
-- [ ] Einen Angriff einbauen: Mit der Taste F greift der Spieler an, wenn er nahe beim Monster ist. Das Monster hat eigene Lebenspunkte, verschwindet bei 0 und erscheint danach an einer zufälligen Stelle neu.
+- [x] Day 1 - Advent of Code 2026 erster Teil
+
+- [ ] Day 1 - Advent of Code 2026 zweiter Teil
