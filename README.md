@@ -2,15 +2,13 @@
 
 # Grob-Planung
 
-Wo stehen Sie mit Ihren Noten? In welchen Modulen waren Sie besonders stark; in welchen sind die ungenügend? Welche davon sind besonders wichtig?
-Was wäre ein geeignetes Projekt für diese LP1?
-
 # 16.10.2026
 - [x] Ein zufälliges Zahlenratespiel entwickeln, das einem mit den Hinweisen „höher“ und „tiefer“ beim Erraten der Zahl hilft.
 - [x] Auf Empfehlung des Lehrers habe ich eine Überprüfung für ungültige Eingaben programmiert. Wenn man etwas anderes als eine Zahl zwischen 1 und 100 eingibt, erscheint die Meldung „Ungültige Eingabe“.
+- [ ] Levels hinzufügen man kann entscheiden Lvl.1 = 1 bis 100,  Lvl.2 = 1-1000,  Lvl.3 = 1 bis 100'000
 
 ✍️Heute habe ich mit der Startaufgabe des Lehrers angefangen, nämlich ein Zahlenratespiel zu programmieren. Er hat mir empfohlen, ungültige Eingaben auszusortieren und dem Benutzer eine Nachricht anzuzeigen, dass er eine falsche Eingabe gemacht hat, die nicht zur Fragestellung passt.
-- [x] Levels hinzufügen man kann entscheiden Lvl.1 = 1 bis 100,  Lvl.2 = 1-1000,  Lvl.3 = 1 bis 100'000
+
 
 
 
@@ -20,11 +18,12 @@ Was wäre ein geeignetes Projekt für diese LP1?
 - [x] Den Passwort-Generator um Grossbuchstaben und Sonderzeichen erweitern, damit abwechslungsreichere Passwörter erstellt werden können. Der Benutzer soll auswählen können, welche Zeichentypen im Passwort vorkommen dürfen.
 - [x] Eine Überprüfung für ungültige Eingaben programmieren, damit beispielsweise falsche Passwortlängen erkannt und mit einer Fehlermeldung beantwortet werden. Zusätzlich soll der Benutzer bestimmen können, wie viele Passwörter generiert und anschliessend im Terminal angezeigt werden.
 
+✍️ Heute habe ich einen Passwort-Generator programmiert, bei dem man die Länge, die Zeichentypen und die Anzahl der Passwörter selbst wählen kann.
+
 
 # 30.10.2026
 
 - [x] HA: Eine Passwort-Bewertung programmieren: Am Schluss wird der Benutzer gefragt, ob er das Passwort bewerten lassen möchte. Wenn er „j“ eingibt, bekommt das Passwort eine Bewertung von 1 bis 10. Die Bewertung hängt davon ab, wie viele Zeichentypen ausgewählt wurden (Kleinbuchstaben, Grossbuchstaben, Zahlen, Sonderzeichen) und wie lang das Passwort ist. Je länger das Passwort und je mehr Zeichentypen, desto besser die Bewertung.
-
 
 
 - [x] Ein Schere-Stein-Papier-Spiel programmieren, bei dem der Benutzer etwas eingibt und der Computer zufällig auswählt.
@@ -32,7 +31,7 @@ Was wäre ein geeignetes Projekt für diese LP1?
 - [x] Mehrere Runden ermöglichen und einen Punktestand für Benutzer und Computer mitzählen.
 - [x] Am Schluss den Gesamtsieger anzeigen und fragen, ob man nochmals spielen möchte (j/n).
 
-- Heute habe ich ein Schere Stein Papier Game programmiert was eine Zufallsoption nimmt nachdem ich meine gesagt habe (Schere, Stein oder Papier). Ich habe diese Idee umgesetzt, da ich es liebe spassige Projekte zu machen und ich eh mit "random" arbeiten wollte weil ich Schwierigkeiten letztes mal hatte.
+✍️ Heute habe ich ein Schere Stein Papier Game programmiert was eine Zufallsoption nimmt nachdem ich meine gesagt habe (Schere, Stein oder Papier). Ich habe diese Idee umgesetzt, da ich es liebe spassige Projekte zu machen und ich eh mit "random" arbeiten wollte weil ich Schwierigkeiten letztes mal hatte.
 
 # 06.11.2026
 
@@ -48,7 +47,7 @@ Was wäre ein geeignetes Projekt für diese LP1?
 - [x] Nach einem Sieg erscheint ein neues Monster. Am Schluss wird angezeigt, wie viele Monster man besiegt hat, und gefragt, ob man nochmals spielen möchte (j/n).
 
 
-- Heute habe ich ein Monster-Kampfspiel im Terminal programmiert, bei dem zufällig ein Goblin, Shrek oder Drache erscheint und man mit Angreifen, Heilen und einem Spezialangriff gegen die Monster kämpft.
+✍️ Heute habe ich ein Monster-Kampfspiel im Terminal programmiert, bei dem zufällig ein Goblin, Shrek oder Drache erscheint und man mit Angreifen, Heilen und einem Spezialangriff gegen die Monster kämpft.
 
 
 # 13.11.2026
@@ -62,7 +61,7 @@ Was wäre ein geeignetes Projekt für diese LP1?
 - [x] Am Anfang einen Schwierigkeitsgrad auswählen lassen (1 = leicht, 2 = schwer): Bei leicht startet der Spieler mit 150 Lebenspunkten, bei schwer mit 70. Ungültige Eingaben werden mit einer Fehlermeldung abgefangen.
 
 
-- Heute habe ich mein Monsterspiel erweitert: Am Anfang gibt man jetzt seinen Namen ein und wählt einen Schwierigkeitsgrad. Ausserdem gibt es mit dem Skelett ein neues Monster, und Schaden, Heilung und Fehler werden in verschiedenen Farben angezeigt. Dabei habe ich gemerkt, dass mein Visual-Studio-Projekt nicht mit GitHub verbunden ist. Das will ich als Hausaufgabe lösen.
+✍️ Heute habe ich mein Monsterspiel erweitert: Am Anfang gibt man jetzt seinen Namen ein und wählt einen Schwierigkeitsgrad. Ausserdem gibt es mit dem Skelett ein neues Monster, und Schaden, Heilung und Fehler werden in verschiedenen Farben angezeigt. Dabei habe ich gemerkt, dass mein Visual-Studio-Projekt nicht mit GitHub verbunden ist. Das will ich als Hausaufgabe lösen.
 
 # 20.11.2026
 
@@ -77,6 +76,8 @@ Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem 
 
 - [x] Am Spielende eine Statistik anzeigen: wie viele Runden gespielt wurden, wie viel Schaden man insgesamt gemacht hat und wie oft man sich geheilt hat.
 
+✍️ Heute habe ich mein Monsterspiel um kritische Treffer, Ausweichen und ein Upgrade-System erweitert, bei dem man nach jedem zweiten Sieg stärker werden kann. Am Spielende wird jetzt ausserdem eine Statistik mit Runden, Schaden und Heilungen angezeigt.
+
 
 
 
@@ -90,6 +91,8 @@ Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem 
 
 - [x] Ein Gold-System einbauen: Jedes besiegte Monster gibt Gold (z. B. Goblin 5, Drache 30). Nach jedem Kampf kann man für 20 Gold einen Heiltrank kaufen. Bei zu wenig Gold oder ungültiger Eingabe erscheint eine Fehlermeldung.
 
+✍️ Heute habe ich mein Monsterspiel um einen Endboss, einen Feuerangriff für den Drachen und ein Gold-System mit Heiltränken erweitert. Ausserdem habe ich im Repo „Spiel“ ein README erstellt, das erklärt, wie das Spiel funktioniert.
+
 
 
 ## 04.12.2026
@@ -101,6 +104,8 @@ Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem 
 - [x] Advent of Code Day 1 Teil 1: Die Container-IDs aus input.txt mit File.ReadAllLines() einlesen, leere Zeilen überspringen und jede Zeile mit int.Parse() in eine Zahl umwandeln. Mit einem Dictionary<int, int> zählen, wie oft jede ID vorkommt. Danach das Dictionary in eine Liste umwandeln, absteigend nach Anzahl sortieren und die drei häufigsten IDs miteinander multiplizieren (Ergebnis als long).
 
 - [x] Advent of Code Day 1 Teil 2: Den Code von Teil 1 wiederverwenden und die Sortierung umdrehen (aufsteigend statt absteigend), damit die drei IDs zuoberst stehen, die am seltensten vorkommen. Diese drei IDs miteinander multiplizieren und die Lösung abgeben.
+
+✍️ Heute habe ich Day 1 von Advent of Code gelöst und dabei zum ersten Mal ein Dictionary benutzt, um zu zählen, wie oft jede ID vorkommt. Mit Sort() habe ich danach die häufigsten und die seltensten IDs gefunden.
 
 
 ## 11.12.2026
