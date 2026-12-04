@@ -1,0 +1,143 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Spieler.cs" id="1_spieler"]
+[ext_resource type="Script" path="res://Monster.cs" id="2_monster"]
+
+[sub_resource type="RectangleShape2D" id="Shape_Boden"]
+size = Vector2(1152, 40)
+
+[sub_resource type="RectangleShape2D" id="Shape_Plattform"]
+size = Vector2(200, 20)
+
+[sub_resource type="RectangleShape2D" id="Shape_Wand"]
+size = Vector2(20, 700)
+
+[sub_resource type="RectangleShape2D" id="Shape_Spieler"]
+size = Vector2(32, 48)
+
+[sub_resource type="RectangleShape2D" id="Shape_Monster"]
+size = Vector2(40, 40)
+
+[sub_resource type="RectangleShape2D" id="Shape_Trefferzone"]
+size = Vector2(48, 48)
+
+[node name="Main" type="Node2D"]
+
+[node name="Boden" type="StaticBody2D" parent="."]
+position = Vector2(576, 628)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Boden"]
+shape = SubResource("Shape_Boden")
+
+[node name="Farbe" type="ColorRect" parent="Boden"]
+offset_left = -576.0
+offset_top = -20.0
+offset_right = 576.0
+offset_bottom = 20.0
+mouse_filter = 2
+color = Color(0.3, 0.6, 0.3, 1)
+
+[node name="Plattform1" type="StaticBody2D" parent="."]
+position = Vector2(350, 490)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Plattform1"]
+shape = SubResource("Shape_Plattform")
+
+[node name="Farbe" type="ColorRect" parent="Plattform1"]
+offset_left = -100.0
+offset_top = -10.0
+offset_right = 100.0
+offset_bottom = 10.0
+mouse_filter = 2
+color = Color(0.2, 0.55, 0.5, 1)
+
+[node name="Plattform2" type="StaticBody2D" parent="."]
+position = Vector2(700, 380)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Plattform2"]
+shape = SubResource("Shape_Plattform")
+
+[node name="Farbe" type="ColorRect" parent="Plattform2"]
+offset_left = -100.0
+offset_top = -10.0
+offset_right = 100.0
+offset_bottom = 10.0
+mouse_filter = 2
+color = Color(0.2, 0.55, 0.5, 1)
+
+[node name="Plattform3" type="StaticBody2D" parent="."]
+position = Vector2(980, 270)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Plattform3"]
+shape = SubResource("Shape_Plattform")
+
+[node name="Farbe" type="ColorRect" parent="Plattform3"]
+offset_left = -100.0
+offset_top = -10.0
+offset_right = 100.0
+offset_bottom = 10.0
+mouse_filter = 2
+color = Color(0.2, 0.55, 0.5, 1)
+
+[node name="WandLinks" type="StaticBody2D" parent="."]
+position = Vector2(-10, 324)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WandLinks"]
+shape = SubResource("Shape_Wand")
+
+[node name="WandRechts" type="StaticBody2D" parent="."]
+position = Vector2(1162, 324)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WandRechts"]
+shape = SubResource("Shape_Wand")
+
+[node name="Spieler" type="CharacterBody2D" parent="."]
+position = Vector2(150, 560)
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("1_spieler")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Spieler"]
+shape = SubResource("Shape_Spieler")
+
+[node name="Farbe" type="ColorRect" parent="Spieler"]
+offset_left = -16.0
+offset_top = -24.0
+offset_right = 16.0
+offset_bottom = 24.0
+mouse_filter = 2
+color = Color(0.2, 0.45, 0.85, 1)
+
+[node name="Monster" type="CharacterBody2D" parent="."]
+position = Vector2(800, 580)
+collision_layer = 4
+collision_mask = 1
+script = ExtResource("2_monster")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Monster"]
+shape = SubResource("Shape_Monster")
+
+[node name="Farbe" type="ColorRect" parent="Monster"]
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+mouse_filter = 2
+color = Color(0.85, 0.25, 0.25, 1)
+
+[node name="Trefferzone" type="Area2D" parent="Monster"]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Monster/Trefferzone"]
+shape = SubResource("Shape_Trefferzone")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="LebenLabel" type="Label" parent="UI"]
+offset_left = 20.0
+offset_top = 15.0
+offset_right = 320.0
+offset_bottom = 55.0
+theme_override_font_sizes/font_size = 28
+text = "Leben: 100 / 100"
