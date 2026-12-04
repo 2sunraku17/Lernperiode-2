@@ -100,4 +100,4 @@ Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem 
 
 - [x] Day 1 - Advent of Code 2026 erster Teil
 
-- [ ] Day 1 - Advent of Code 2026 zweiter Teil
+- [x] Day 1 - Advent of Code 2026 zweiter Teil
