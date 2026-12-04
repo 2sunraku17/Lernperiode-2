@@ -90,7 +90,7 @@ Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem 
 
 - [x] Ein Gold-System einbauen: Jedes besiegte Monster gibt Gold (z. B. Goblin 5, Drache 30). Nach jedem Kampf kann man für 20 Gold einen Heiltrank kaufen. Bei zu wenig Gold oder ungültiger Eingabe erscheint eine Fehlermeldung.
 
-## 04.12.2026
+
 
 ## 04.12.2026
 
@@ -98,6 +98,17 @@ Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem 
 
 - [x] HA: Ein Monster einbauen, das auf dem Boden hin und her läuft. Wenn der Spieler das Monster berührt, verliert er Lebenspunkte. Die Lebenspunkte werden oben im Bild mit einem Label angezeigt.
 
-- [x] Day 1 - Advent of Code 2026 erster Teil
+- [x] Advent of Code Day 1 Teil 1: Die Container-IDs aus input.txt mit File.ReadAllLines() einlesen, leere Zeilen überspringen und jede Zeile mit int.Parse() in eine Zahl umwandeln. Mit einem Dictionary<int, int> zählen, wie oft jede ID vorkommt. Danach das Dictionary in eine Liste umwandeln, absteigend nach Anzahl sortieren und die drei häufigsten IDs miteinander multiplizieren (Ergebnis als long).
 
-- [x] Day 1 - Advent of Code 2026 zweiter Teil
+- [x] Advent of Code Day 1 Teil 2: Den Code von Teil 1 wiederverwenden und die Sortierung umdrehen (aufsteigend statt absteigend), damit die drei IDs zuoberst stehen, die am seltensten vorkommen. Diese drei IDs miteinander multiplizieren und die Lösung abgeben.
+
+
+## 11.12.2026
+
+- [ ] HA: Advent of Code Day 2 Teil 1: Den Input mit File.ReadAllText() einlesen und mit einer foreach-Schleife jeden Buchstaben durchgehen. Mit IndexOf() und Modulo (%) die Distanz zur nächsten Farbe berechnen und alle Distanzen in einem long aufsummieren. Zuerst mit den Beispielen testen, dann die Lösung abgeben.
+
+- [ ] Advent of Code Day 2 Teil 2: Die Änderungen gegenüber Teil 1 analysieren, den bestehenden Code anpassen und die Lösung abgeben.
+
+- [ ] Advent of Code Day 3 Teil 1: Die Karte mit File.ReadAllLines() als 2D-Raster (Grid) einlesen und einzelne Felder mit karte[y][x] abfragen. Mit verschachtelten for-Schleifen jede mögliche linke obere Ecke und jede Quadratgrösse durchgehen und prüfen, ob an allen vier Ecken ein Baum (#) steht. Alle gefundenen Quadrate zählen und zuerst mit den Beispielen testen (5 und 30).
+
+- [ ] Advent of Code Day 3 Teil 2: Die Änderungen gegenüber Teil 1 analysieren, den Code in Methoden aufteilen, damit er wiederverwendet werden kann, und die Lösung abgeben.
