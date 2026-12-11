@@ -110,7 +110,7 @@ Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem 
 
 ## 11.12.2026
 
-- [ ] HA: Advent of Code Day 2 Teil 1: Den Input mit File.ReadAllText() einlesen und mit einer foreach-Schleife jeden Buchstaben durchgehen. Mit IndexOf() und Modulo (%) die Distanz zur nächsten Farbe berechnen und alle Distanzen in einem long aufsummieren. Zuerst mit den Beispielen testen, dann die Lösung abgeben.
+- [x] HA: Advent of Code Day 2 Teil 1: Den Input mit File.ReadAllText() einlesen und mit einer foreach-Schleife jeden Buchstaben durchgehen. Mit IndexOf() und Modulo (%) die Distanz zur nächsten Farbe berechnen und alle Distanzen in einem long aufsummieren. Zuerst mit den Beispielen testen, dann die Lösung abgeben.
 
 - [ ] Advent of Code Day 2 Teil 2: Die Änderungen gegenüber Teil 1 analysieren, den bestehenden Code anpassen und die Lösung abgeben.
 
