@@ -116,4 +116,23 @@ Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem 
 
 - [x] Advent of Code Day 3 Teil 1: Die Karte mit File.ReadAllLines() als 2D-Raster (Grid) einlesen und einzelne Felder mit karte[y][x] abfragen. Mit verschachtelten for-Schleifen jede mögliche linke obere Ecke und jede Quadratgrösse durchgehen und prüfen, ob an allen vier Ecken ein Baum (#) steht. Alle gefundenen Quadrate zählen und zuerst mit den Beispielen testen (5 und 30).
 
+✍️ Heute habe ich Day 2 und Teil 1 von Day 3 von Advent of Code gelöst. Bei Day 2 habe ich gelernt, wie man mit Modulo (%) im Kreis rechnet, und dass man die input.txt in Visual Studio auf „Immer kopieren“ stellen muss, damit das Programm sie findet. Bei Day 3 habe ich die Karte als Raster eingelesen und mit verschachtelten for-Schleifen alle Quadrate gezählt.
+
+
+## 18.12.2026
+
 - [ ] Advent of Code Day 3 Teil 2: Die Änderungen gegenüber Teil 1 analysieren, den Code in Methoden aufteilen, damit er wiederverwendet werden kann, und die Lösung abgeben.
+
+- [ ] Advent of Code Day 4 Teil 1: Die Barcodes einlesen und für jeden die kürzeste Anweisung finden, die mit Wiederholen den Barcode ergibt (? = egal). Alle Längen zusammenzählen und mit dem Beispiel testen (16).
+
+- [ ] Advent of Code Day 4 Teil 2: Die Änderungen gegenüber Teil 1 analysieren, den bestehenden Code anpassen und die Lösung abgeben.
+
+- [ ] Advent of Code Day 5 Teil 1: Die Knöpfe einlesen und für jeden Knopf eine Methode schreiben. Mit einem HashSet alle Zahlen sammeln, die man mit max. 3 Knopfdrücken erreicht, und zusammenzählen. Zuerst mit dem Beispiel testen (4268).
+
+- [ ] Advent of Code Day 5 Teil 2: Die Änderungen gegenüber Teil 1 analysieren, den bestehenden Code anpassen und die Lösung abgeben.
+
+## Fertige Lernperiode
+
+# Douku:
+
+# Reflexion:
