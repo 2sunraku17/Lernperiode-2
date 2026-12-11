@@ -112,8 +112,8 @@ Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem 
 
 - [x] HA: Advent of Code Day 2 Teil 1: Den Input mit File.ReadAllText() einlesen und mit einer foreach-Schleife jeden Buchstaben durchgehen. Mit IndexOf() und Modulo (%) die Distanz zur nächsten Farbe berechnen und alle Distanzen in einem long aufsummieren. Zuerst mit den Beispielen testen, dann die Lösung abgeben.
 
-- [ ] Advent of Code Day 2 Teil 2: Die Änderungen gegenüber Teil 1 analysieren, den bestehenden Code anpassen und die Lösung abgeben.
+- [x] Advent of Code Day 2 Teil 2: Die Änderungen gegenüber Teil 1 analysieren, den bestehenden Code anpassen und die Lösung abgeben.
 
-- [ ] Advent of Code Day 3 Teil 1: Die Karte mit File.ReadAllLines() als 2D-Raster (Grid) einlesen und einzelne Felder mit karte[y][x] abfragen. Mit verschachtelten for-Schleifen jede mögliche linke obere Ecke und jede Quadratgrösse durchgehen und prüfen, ob an allen vier Ecken ein Baum (#) steht. Alle gefundenen Quadrate zählen und zuerst mit den Beispielen testen (5 und 30).
+- [x] Advent of Code Day 3 Teil 1: Die Karte mit File.ReadAllLines() als 2D-Raster (Grid) einlesen und einzelne Felder mit karte[y][x] abfragen. Mit verschachtelten for-Schleifen jede mögliche linke obere Ecke und jede Quadratgrösse durchgehen und prüfen, ob an allen vier Ecken ein Baum (#) steht. Alle gefundenen Quadrate zählen und zuerst mit den Beispielen testen (5 und 30).
 
 - [ ] Advent of Code Day 3 Teil 2: Die Änderungen gegenüber Teil 1 analysieren, den Code in Methoden aufteilen, damit er wiederverwendet werden kann, und die Lösung abgeben.
