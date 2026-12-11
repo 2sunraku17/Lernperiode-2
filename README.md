@@ -2,7 +2,7 @@
 
 # Grob-Planung
 
-# 16.10.2026
+## 16.10.2026
 - [x] Ein zufälliges Zahlenratespiel entwickeln, das einem mit den Hinweisen „höher“ und „tiefer“ beim Erraten der Zahl hilft.
 - [x] Auf Empfehlung des Lehrers habe ich eine Überprüfung für ungültige Eingaben programmiert. Wenn man etwas anderes als eine Zahl zwischen 1 und 100 eingibt, erscheint die Meldung „Ungültige Eingabe“.
 - [ ] Levels hinzufügen man kann entscheiden Lvl.1 = 1 bis 100,  Lvl.2 = 1-1000,  Lvl.3 = 1 bis 100'000
@@ -12,7 +12,7 @@
 
 
 
-# 23.10.2026
+## 23.10.2026
 - [x] Den Benutzer nach der gewünschten Passwortlänge fragen und die Eingabe im Programm verarbeiten. Anschliessend soll die eingegebene Länge zur Kontrolle im Terminal ausgegeben werden.
 - [x] Einen Passwort-Generator entwickeln, der mithilfe von Zufallszahlen Kleinbuchstaben und Zahlen auswählt und zu einem Passwort kombiniert. Die Länge des generierten Passworts soll der eingegebenen Länge entsprechen.
 - [x] Den Passwort-Generator um Grossbuchstaben und Sonderzeichen erweitern, damit abwechslungsreichere Passwörter erstellt werden können. Der Benutzer soll auswählen können, welche Zeichentypen im Passwort vorkommen dürfen.
@@ -21,7 +21,7 @@
 ✍️ Heute habe ich einen Passwort-Generator programmiert, bei dem man die Länge, die Zeichentypen und die Anzahl der Passwörter selbst wählen kann.
 
 
-# 30.10.2026
+## 30.10.2026
 
 - [x] HA: Eine Passwort-Bewertung programmieren: Am Schluss wird der Benutzer gefragt, ob er das Passwort bewerten lassen möchte. Wenn er „j“ eingibt, bekommt das Passwort eine Bewertung von 1 bis 10. Die Bewertung hängt davon ab, wie viele Zeichentypen ausgewählt wurden (Kleinbuchstaben, Grossbuchstaben, Zahlen, Sonderzeichen) und wie lang das Passwort ist. Je länger das Passwort und je mehr Zeichentypen, desto besser die Bewertung.
 
@@ -33,7 +33,7 @@
 
 ✍️ Heute habe ich ein Schere Stein Papier Game programmiert was eine Zufallsoption nimmt nachdem ich meine gesagt habe (Schere, Stein oder Papier). Ich habe diese Idee umgesetzt, da ich es liebe spassige Projekte zu machen und ich eh mit "random" arbeiten wollte weil ich Schwierigkeiten letztes mal hatte.
 
-# 06.11.2026
+## 06.11.2026
 
 - [x] HA: Mit ToLower() die Eingabe in Kleinbuchstaben umwandeln, damit das Programm „Papier“ und „papier“ beide erkennt.
 
@@ -50,7 +50,7 @@
 ✍️ Heute habe ich ein Monster-Kampfspiel im Terminal programmiert, bei dem zufällig ein Goblin, Shrek oder Drache erscheint und man mit Angreifen, Heilen und einem Spezialangriff gegen die Monster kämpft.
 
 
-# 13.11.2026
+## 13.11.2026
 
 - [x] Am Anfang den Spielernamen abfragen und ihn im Spiel verwenden, zum Beispiel „Muris greift an und macht 15 Schaden!“ und bei der Lebenspunkte-Anzeige.
 
@@ -63,7 +63,7 @@
 
 ✍️ Heute habe ich mein Monsterspiel erweitert: Am Anfang gibt man jetzt seinen Namen ein und wählt einen Schwierigkeitsgrad. Ausserdem gibt es mit dem Skelett ein neues Monster, und Schaden, Heilung und Fehler werden in verschiedenen Farben angezeigt. Dabei habe ich gemerkt, dass mein Visual-Studio-Projekt nicht mit GitHub verbunden ist. Das will ich als Hausaufgabe lösen.
 
-# 20.11.2026
+## 20.11.2026
 
 - [x] HA: Mein GitHub-Repo „Lernperiode-2“ in Visual Studio klonen, das Monsterspiel als Projektordner hinzufügen und mit „Commit und Push“ hochladen, damit Änderungen direkt aus Visual Studio auf GitHub kommen.
 Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem Grund habe ich die Spiel-.cs Dateien gelöscht oder werde sie noch löschen, denn das ganze Projekt mit Aktualisierungen befindet sich in 2sunraku17/Spiel
@@ -131,8 +131,8 @@ Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem 
 
 - [ ] Advent of Code Day 5 Teil 2: Die Änderungen gegenüber Teil 1 analysieren, den bestehenden Code anpassen und die Lösung abgeben.
 
-## Fertige Lernperiode
+# Fertige Lernperiode
 
-# Douku:
+### Douku:
 
-# Reflexion:
+### Reflexion:
