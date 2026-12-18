@@ -124,16 +124,27 @@ Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem 
 
 - [x] Advent of Code Day 3 Teil 2: Den Code in Methoden aufteilen und so erweitern, dass auch gedrehte Quadrate gezählt werden. Zuerst mit den Beispielen testen (6 und 196), dann die Lösung abgeben.
   
-- [ ] Advent of Code Day 4 Teil 1: Die Barcodes einlesen und für jeden die kürzeste Anweisung finden, die mit Wiederholen den Barcode ergibt (? = egal). Alle Längen zusammenzählen und mit dem Beispiel testen (16).
+- [x] Advent of Code Day 4 Teil 1: Die Barcodes einlesen und für jeden die kürzeste Anweisung finden, die mit Wiederholen den Barcode ergibt (? = egal). Alle Längen zusammenzählen und mit dem Beispiel testen (16).
 
-- [ ] Advent of Code Day 4 Teil 2: Die Änderungen gegenüber Teil 1 analysieren, den bestehenden Code anpassen und die Lösung abgeben.
+- [x] Advent of Code Day 4 Teil 2: Die Änderungen gegenüber Teil 1 analysieren, den bestehenden Code anpassen und die Lösung abgeben.
 
-- [ ] Advent of Code Day 5 Teil 1: Die Knöpfe einlesen und für jeden Knopf eine Methode schreiben. Mit einem HashSet alle Zahlen sammeln, die man mit max. 3 Knopfdrücken erreicht, und zusammenzählen. Zuerst mit dem Beispiel testen (4268).
+- [x] Advent of Code Day 5 Teil 1: Die Knöpfe einlesen und für jeden Knopf eine Methode schreiben. Mit einem HashSet alle Zahlen sammeln, die man mit max. 3 Knopfdrücken erreicht, und zusammenzählen. Zuerst mit dem Beispiel testen (4268).
 
-- [ ] Advent of Code Day 5 Teil 2: Die Änderungen gegenüber Teil 1 analysieren, den bestehenden Code anpassen und die Lösung abgeben.
+- [x] Advent of Code Day 5 Teil 2: Die Änderungen gegenüber Teil 1 analysieren, den bestehenden Code anpassen und die Lösung abgeben.
 
 # Fertige Lernperiode
 
 ### Douku:
+In dieser Lernperiode habe ich verschiedene Programme in C# programmiert. Angefangen habe ich mit einem Zahlenratespiel, bei dem man mit den Hinweisen „höher“ und „tiefer“ eine Zufallszahl erraten muss. Danach habe ich einen Passwort-Generator gemacht, bei dem man die Länge, die Zeichentypen und die Anzahl der Passwörter selbst wählen kann. Am Schluss bekommt das Passwort noch eine Bewertung von 1 bis 10. Danach habe ich ein Schere-Stein-Papier-Spiel mit Punktestand programmiert.
+
+Mein grösstes Projekt war das Monsterspiel im Terminal. Dort kämpft man gegen zufällige Monster wie Goblin, Shrek, Drache oder Skelett und kann angreifen, sich heilen oder einen Spezialangriff machen. Mit der Zeit habe ich immer mehr eingebaut: Spielernamen, Schwierigkeitsgrade, Farben, kritische Treffer, Ausweichen, Upgrades, Gold mit Heiltränken, einen Endboss und eine Statistik am Schluss. Den Code habe ich auf GitHub hochgeladen und ein README dazu geschrieben: https://github.com/2sunraku17/Spiel
+
+Als Hausaufgabe habe ich in Godot ein kleines 2D-Spiel gemacht, mit einer Spielerfigur, die laufen und springen kann, und einem Monster, das Lebenspunkte abzieht. Zum Schluss habe ich bei Advent of Code mitgemacht und Day 1 bis Day 5 gelöst, jeweils Teil 1 und Teil 2. Dabei habe ich mit Dictionary, HashSet, Modulo, 2D-Rastern, verschachtelten Schleifen und eigenen Methoden gearbeitet. Die Dateien habe ich nach Tag und Teil benannt, zum Beispiel 4.2AdventOfCode.cs.
+
 
 ### Reflexion:
+Am meisten Spass gemacht haben mir das Monsterspiel, der Passwort-Generator und Advent of Code. Beim Monsterspiel fand ich es cool, dass ich jede Woche neue Sachen einbauen konnte und das Spiel immer besser wurde. Bei Advent of Code hat es mir gefallen, dass man eine echte Lösung abgeben kann und sofort sieht, ob sie stimmt.
+
+Am schwierigsten war für mich, die Logik bei Advent of Code zu verstehen. Die Aufgaben sind lang und auf Englisch, und ich musste oft zuerst herausfinden, was überhaupt gefragt ist, bevor ich programmieren konnte. Besonders bei Teil 2 ändert sich die Aufgabe oft so, dass der Code von Teil 1 nicht mehr reicht, zum Beispiel weil er zu langsam ist. Auch Godot war schwierig, weil es ein ganz neues Programm für mich war und alles anders funktioniert als in Visual Studio.
+
+Gelernt habe ich viel über Zufallszahlen, das Abfangen von ungültigen Eingaben, Dictionaries, HashSets, das Aufteilen von Code in Methoden und wie man Projekte mit GitHub verbindet. In der nächsten Lernperiode will ich mehr selbst ausprobieren, bevor ich nach Hilfe frage, damit ich die Lösungen besser verstehe und mir länger merken kann.
