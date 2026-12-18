@@ -122,7 +122,7 @@ Antwort: Code vom Monsterspiel: https://github.com/2sunraku17/Spiel. Aus diesem 
 ## 18.12.2026
 
 
-- [ ] Advent of Code Day 3 Teil 2: Den Code in Methoden aufteilen und so erweitern, dass auch gedrehte Quadrate gezählt werden. Zuerst mit den Beispielen testen (6 und 196), dann die Lösung abgeben.
+- [x] Advent of Code Day 3 Teil 2: Den Code in Methoden aufteilen und so erweitern, dass auch gedrehte Quadrate gezählt werden. Zuerst mit den Beispielen testen (6 und 196), dann die Lösung abgeben.
   
 - [ ] Advent of Code Day 4 Teil 1: Die Barcodes einlesen und für jeden die kürzeste Anweisung finden, die mit Wiederholen den Barcode ergibt (? = egal). Alle Längen zusammenzählen und mit dem Beispiel testen (16).
 
